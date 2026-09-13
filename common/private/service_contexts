@@ -29,3 +29,6 @@ theme_engine                                  u:object_r:theme_engine_service:s0
 
 # PowerInsight
 power_insight                             u:object_r:power_insight_service:s0
+
+# Optimization Engine
+optimization    u:object_r:optimization_service:s0

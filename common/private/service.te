@@ -26,3 +26,5 @@ type theme_engine_service, system_api_service, system_server_service, service_ma
 
 # PowerInsight
 type power_insight_service, system_api_service, system_server_service, service_manager_type;
+
+type optimization_service, system_server_service, service_manager_type;
