@@ -66,5 +66,7 @@ persist.sys.xtra-daemon.enabled        u:object_r:xtra_control_prop:s0 exact boo
 persist.sysui.disable_mirroring_confirmation_dialog u:object_r:hdmi_config_prop:s0
 
 # USB
+sys.usb.deny_new                       u:object_r:usb_control_prop:s0 exact bool
+sys.usb.deny_new.applied               u:object_r:usb_control_prop:s0 exact bool
 ro.usb.uvc.disable_video_encode_flag   u:object_r:usb_uvc_config_prop:s0
 vendor.usb.uvc.payload_transfer_size   u:object_r:usb_uvc_config_prop:s0
