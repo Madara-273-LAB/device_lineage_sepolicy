@@ -24,3 +24,6 @@
 
 # Sandbox
 /data/system_ce/[0-9]*/sandbox/vault(/.*)?  u:object_r:ax_sandbox_vault_file:s0
+
+# Game drivers, loaded by the games like their own libraries
+/data/misc/gamedrivers(/.*)?                u:object_r:apk_data_file:s0
